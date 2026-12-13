@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/dashaun-group/eureka-server/badge)](https://scorecard.dev/viewer/?uri=github.com/dashaun-group/eureka-server) [![CodeQL](https://github.com/dashaun-group/eureka-server/actions/workflows/codeql.yml/badge.svg)](https://github.com/dashaun-group/eureka-server/actions/workflows/codeql.yml) [![Known Vulnerabilities](https://snyk.io/test/github/dashaun-group/eureka-server/badge.svg)](https://snyk.io/test/github/dashaun-group/eureka-server) [![Security Policy](https://img.shields.io/badge/Security-Policy-blue?logo=github)](https://github.com/dashaun-group/eureka-server/security/policy)
+
 eureka-server is the service registry for the insurance platform demo. Every
 other service registers here on startup; the gateway discovers all downstream
 services through this registry. It has no business endpoints and no
