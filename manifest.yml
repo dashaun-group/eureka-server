@@ -1,10 +1,14 @@
 applications:
 - name: eureka-server
   memory: 2G
-  buildpack: java_buildpack
+  buildpacks:
+  - java_buildpack
   path: target/eureka-server-0.0.1-SNAPSHOT.jar
   routes:
   - route: eureka-server.apps.internal
   health-check-type: http
   health-check-http-endpoint: /actuator/health
   timeout: 120
+  env:
+    JBP_CONFIG_OPEN_JDK_JRE: '{ jre: { version: 25.+ } }'
+    BP_JVM_VERSION: '25'
